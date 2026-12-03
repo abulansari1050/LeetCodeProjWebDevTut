@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:#f4f4f4;
+    font-family:A5rial, sans-serif;
+}
+
+.container{
+    width:600px;
+    padding:25px;
+    border:2px solid #333;
+}
+
+h1{
+    margin-bottom:20px;
+    text-align: center;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.search-box input{
+    flex:1;
+    padding:10px;
+}
+
+.search-box button{
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-around;
+    margin-bottom:30px;
+}
+
+.progress{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+border-radius:50%;
+border: 1px solid #333;
+box-shadow: 1px 2px 3px 0 black;
+    gap:10px;
+}
+.easy-prog,
+.medium-prog,
+.hard-prog{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    background: conic-gradient(#4caf50 var(--progress-degree, 0%), #ecd866 0%);
+     flex-direction: column;
+
+
+}
+.cards{
+    display:flex;
+    justify-content:space-around;
+    gap:15px;
+}
+
+.card{
+    width:150px;
+    height:60px;
+    border:2px solid green;
+    display:flex;
+    justify-content:center;
+    background: linear-gradient(to right, #4caf50, #ecd866);
+    align-items:center;
+    font-weight:bold;
+}
